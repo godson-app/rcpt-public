@@ -1,0 +1,14 @@
+FRESH MART
+12 HIGH STREET
+BANGALORE
+
+DATE 31/03/2026
+ITEM A           120.00
+ITEM B            89.00
+
+SUBTOTAL         209.00
+TAX               10.45
+TOTAL            219.45
+
+THANK YOU
+

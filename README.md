@@ -85,6 +85,8 @@ Current work is centered on:
 - building parsing rules for common receipt fields
 - organizing local persistence for structured extraction results
 
+Reference snippets for the OCR-to-structured-data flow are included under [sample-code](/Users/godson/AndroidStudioProjects/rcpt/showcase/sample-code).
+
 ## Future improvements
 
 - introduce confidence scoring for extracted fields and surface low-confidence results for review
